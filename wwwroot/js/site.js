@@ -3,5 +3,10 @@
 
 // Write your JavaScript code.
 $("#calcBtn").click(function () {
-    $("#totalCost").val("$" + ($("#hours").val() * $("#price").val()));
+    if ($("#hours").val() < 0) {
+        alert("please enter a valid amount of hours.");
+    }
+    else {
+        $("#totalCost").val("$" + ($("#hours").val() * $("#price").val()));
+    }
 });
