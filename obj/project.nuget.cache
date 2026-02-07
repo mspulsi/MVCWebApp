@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "FD/EWhdbNCs=",
+  "success": true,
+  "projectFilePath": "/Users/mspul/RiderProjects/MVCWebApp/MVCWebApp.csproj",
+  "expectedPackageFiles": [
+    "/Users/mspul/.nuget/packages/jquery/3.7.1/jquery.3.7.1.nupkg.sha512"
+  ],
+  "logs": []
+}
